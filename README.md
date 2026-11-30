@@ -1,10 +1,11 @@
 # 🖨️ Integração Java com Impressora Elgin i9
-### *(Coloque aqui o nome do seu projeto)*
+### João Guilherme de Oliveira — RA: 242949
+
 ---
 
 ## 📘 Sobre o Projeto
 
-Este projeto foi desenvolvido por alunos com o objetivo de criar uma aplicação Java capaz de se comunicar com a impressora **Elgin i9**, utilizando comandos **ESC/POS**, testes de impressão e interação via porta de comunicação.  
+Este projeto foi desenvolvido com o objetivo de criar uma aplicação Java capaz de se comunicar com a impressora **Elgin i9**, utilizando comandos **ESC/POS**, testes de impressão e interação via porta de comunicação.  
 O trabalho faz parte da disciplina de **Programação Orientada a Objetos**.
 
 ---
@@ -21,11 +22,12 @@ O trabalho faz parte da disciplina de **Programação Orientada a Objetos**.
 
 ## 📁 Estrutura do Projeto
 
+```text
 /src → Código-fonte principal
 /lib → Bibliotecas e dependências externas
 /docs → Materiais adicionais e documentação
 /examples → Testes e arquivos de demonstração
-
+```
 
 ---
 
@@ -72,9 +74,7 @@ O trabalho faz parte da disciplina de **Programação Orientada a Objetos**.
 
 ---
 
-## 👥 Autores  
-*(em ordem alfabética)*
+## 👤 Autor
 
-- Ana Beatriz Souza
-- Carlos Henrique Pereira
-- Marcos Vinicius Almeida
+- **João Guilherme de Oliveira**
+- **RA: 242949**
